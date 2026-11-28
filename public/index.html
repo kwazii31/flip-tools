@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Flipper Studio</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="Flipper Studio home">
+        <span class="brand-mark">F<span>/</span></span>
+        <span><strong>FLIPPER<br>STUDIO</strong><small>DEVICE WORKSPACE</small></span>
+      </a>
+      <div class="sidebar-label"><span>YOUR WORKSPACE</span><span>01 — 07</span></div>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#overview" data-page="overview" aria-label="Overview"><span class="nav-icon">◫</span><span class="nav-label">Overview</span></a>
+        <a href="#library" data-page="library" aria-label="App library"><span class="nav-icon">▦</span><span class="nav-label"><span class="nav-long">App </span>library</span><span class="nav-new">EXPLORE</span></a>
+        <a href="#install" data-page="install" aria-label="Install a file"><span class="nav-icon">↓</span><span class="nav-label">Install<span class="nav-long"> a file</span></span></a>
+        <a href="#control" data-page="control" aria-label="Device control"><span class="nav-icon">⌘</span><span class="nav-label"><span class="nav-long">Device </span>control</span></a>
+        <a href="#signals" data-page="signals" aria-label="Signal lab"><span class="nav-icon">⌁</span><span class="nav-label">Signal<span class="nav-long"> lab</span></span></a>
+        <a href="#settings" data-page="settings" aria-label="Settings"><span class="nav-icon">⚙</span><span class="nav-label">Settings</span></a>
+        <a href="#learn" data-page="learn" aria-label="Field guide"><span class="nav-icon">◇</span><span class="nav-label"><span class="nav-long">Field </span>guide</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-card"><span class="side-card-index">NOTE / 001</span><strong>Curiosity is<br>the whole point.</strong><p>Explore with permission. Make something unexpected.</p><span class="side-card-icon" aria-hidden="true">✳</span></div>
+        <div class="sidebar-foot"><span>BUILT FOR TINKERING</span><span>✳</span></div>
+      </div>
+    </aside>
+
+    <main id="main-content" tabindex="-1">
+      <header class="topbar">
+        <div class="breadcrumb"><span class="breadcrumb-dot"></span> STUDIO <span>/</span> <strong id="breadcrumb">OVERVIEW</strong></div>
+        <div class="top-actions"><span class="status"><i id="status-dot"></i><span id="status-text">Not connected</span></span><button class="button button-dark button-small" id="connect">Connect Flipper <span>↗</span></button></div>
+      </header>
+
+      <div class="content">
+        <section class="page" id="overview">
+          <div class="page-intro"><div class="hero-copy"><div class="hero-kicker"><span class="hero-dot"></span> THE FLIPPER WORKBENCH <span> / 001</span></div><h1>Your Flipper.<br><em>Your workbench.</em></h1><p>Connect your Flipper, find your next project, and keep everything in one place.</p><div class="hero-actions"><button class="button button-dark" id="hero-connect">Connect your Flipper <span>↗</span></button><a class="button button-plain" href="#library">Explore the library <span>→</span></a></div><div class="hero-caption">MADE FOR CURIOUS HANDS &nbsp; / &nbsp; USE WITH PERMISSION</div></div>
+            <div class="hero-visual" aria-hidden="true"><span class="visual-coordinate">OBJECT NO. 001</span><div class="device-photo"><img src="/flipper-zero.jpg" alt=""><span>FLIPPER ZERO <b>↗</b></span></div><div class="visual-spark">✳</div><span class="visual-caption">YOUR DEVICE.<br>YOUR BENCH.</span><span class="visual-index">FIELD NOTES / 01</span></div>
+          </div>
+
+          <div class="section-title"><div><div class="eyebrow">PICK UP WHERE YOU WANT</div><h2>Your starting points<span class="orange">.</span></h2></div><span class="section-note">THREE WAYS IN &nbsp; / &nbsp; 01—03</span></div>
+          <div class="quick-grid">
+            <a class="quick-card" href="#library"><div class="card-top"><div class="card-icon peach">▦</div><span>01 / DISCOVER</span></div><span class="card-arrow">↗</span><h3>Find your next app</h3><p>Discover community-made tools and apps in the official catalog.</p><span class="card-link">EXPLORE LIBRARY <b>→</b></span></a>
+            <a class="quick-card" href="#install"><div class="card-top"><div class="card-icon lavender">↓</div><span>02 / INSTALL</span></div><span class="card-arrow">↗</span><h3>Install a FAP</h3><p>Have a compatible app file? Send it straight to your Flipper.</p><span class="card-link">INSTALL A FILE <b>→</b></span></a>
+            <a class="quick-card" href="#learn"><div class="card-top"><div class="card-icon mint">◇</div><span>03 / LEARN</span></div><span class="card-arrow">↗</span><h3>Learn the ropes</h3><p>Find documentation, safety notes, and firmware resources.</p><span class="card-link">OPEN FIELD GUIDE <b>→</b></span></a>
+          </div>
+
+          <div class="device-panel"><div class="device-panel-icon">⌁</div><div><div class="eyebrow">DEVICE CHECK-IN</div><h3 id="device-title">Your Flipper is waiting.</h3><p id="device-description">Plug it in with a USB data cable to see your device details.</p></div><button class="button button-outline" id="panel-connect">Connect device <span>↗</span></button></div>
+          <pre id="device-info" class="device-info" hidden></pre>
+          <div class="studio-install-shortcut" id="studio-install-shortcut" hidden><span>Take Flipper Studio with you on your device.</span><button class="button button-outline" id="studio-install-open">Install Flipper Studio ↗</button></div>
+        </section>
+
+        <section class="page" id="library" hidden>
+          <div class="sub-intro"><div class="eyebrow"><span class="spark">✳</span> DISCOVER SOMETHING NEW</div><h1>The app <em>library.</em></h1><p>Start exploring community projects. Security research tools belong here too &mdash; capability alone is not malware.</p></div>
+          <div class="library-hero"><div><span class="pill">COMMUNITY CATALOG</span><h2>A world of ideas,<br>one little device.</h2><p>Browse apps, check their source and compatibility, then install through Flipper Lab. Disconnect here first so Lab can use the USB port.</p><a class="button button-dark" href="https://lab.flipper.net/apps" target="_blank" rel="noopener noreferrer">Open Flipper Lab <span>↗</span></a></div><div class="library-decoration" aria-hidden="true"><span>✳</span><span>▦</span><span>✦</span></div></div>
+          <div class="catalog-panel"><div class="section-title"><div><div class="eyebrow">LIVE COMMUNITY INDEX</div><h2>Find an app<span class="orange">.</span></h2></div><button id="load-catalog" class="button button-outline">Load catalog ↻</button></div><p>Loads public app names and categories from GitHub. Results are unreviewed and may not be compatible with Momentum.</p><div class="catalog-filters"><label>Search<input id="catalog-search" type="search" placeholder="Search app names"></label><label>Category<select id="catalog-category"><option value="">All categories</option></select></label></div><div id="catalog-status" role="status">The catalog is not loaded yet.</div><div id="catalog-results" class="catalog-results"></div><button id="catalog-more" class="button button-outline" hidden>Show more</button></div>
+          <div class="section-title"><div><div class="eyebrow">PICK A DIRECTION</div><h2>Explore by interest<span class="orange">.</span></h2></div></div>
+          <div class="interest-grid">
+            <article><span class="interest-icon">⌁</span><h3>Wireless &amp; Sub-GHz</h3><p>Protocols, signals, and radio research.</p></article>
+            <article><span class="interest-icon">◈</span><h3>NFC &amp; RFID</h3><p>Explore contactless technologies.</p></article>
+            <article><span class="interest-icon">⌘</span><h3>GPIO &amp; hardware</h3><p>Make connections beyond the screen.</p></article>
+            <article><span class="interest-icon">ᛒ</span><h3>Bluetooth &amp; USB</h3><p>Experiment with interfaces and devices.</p></article>
+          </div>
+          <div class="notice"><strong>A note on trust.</strong> This workspace does not scan or certify third-party apps. Review their code, source, permissions, and compatibility before installing. Some research tools can disrupt devices or networks; use only with permission. Momentum builds may not match the catalog's firmware API.</div>
+        </section>
+
+        <section class="page" id="install" hidden>
+          <div class="sub-intro"><div class="eyebrow"><span class="spark">✳</span> BRING YOUR OWN APP</div><h1>Make it <em>yours.</em></h1><p>Install a locally selected Flipper application to your device over USB.</p></div>
+          <div class="install-layout">
+            <div class="form-card"><div class="step-number">01 / INSTALL</div><h2>Send an app to your Flipper<span class="orange">.</span></h2><p>Use a trusted <strong>.fap</strong> built for your exact Momentum firmware version. Some apps also need additional assets or hardware.</p>
+              <form id="install-form"><label for="app-file">Application file</label><input id="app-file" type="file" accept=".fap" required><label for="category">App menu category</label><select id="category"><option>Tools</option><option>GPIO</option><option>NFC</option><option>RFID</option><option>Sub-GHz</option><option>Bluetooth</option><option>Games</option><option>Misc</option></select><div class="install-warning">This only copies the FAP. It does not check for malware, verify firmware compatibility, or install extra assets.</div><button class="button button-dark full-width" type="submit" id="install-button">Install selected app <span>→</span></button><progress id="progress" max="1" value="0" hidden></progress><div id="install-result" role="status" aria-live="polite"></div></form>
+            </div>
+            <div class="tips-card"><div class="tips-icon">✳</div><h3>A few things first.</h3><ol><li>Connect your Flipper and insert a working microSD card.</li><li>Choose a trusted FAP compatible with your firmware.</li><li>Pick a category and install. Open it under <strong>Apps</strong> on your Flipper.</li></ol><p>Existing filenames are never overwritten. If a transfer fails, an incomplete file may remain on the SD card.</p></div>
+          </div>
+          <div class="studio-install-shortcut"><span>Want the Flipper Studio device app?</span><button class="button button-outline needs-device" id="studio-install-open-page">Install Flipper Studio ↗</button></div>
+        </section>
+
+        <section class="page" id="control" hidden>
+          <div class="sub-intro"><div class="eyebrow"><span class="spark">✳</span> HANDS ON</div><h1>Take <em>control.</em></h1><p>Send button presses over USB. Watch the Flipper's own screen while using the controls.</p></div>
+          <div class="install-layout"><div class="form-card"><div class="step-number">REMOTE INPUT</div><h2>Your device, within reach<span class="orange">.</span></h2><p>Short presses only. The physical screen is not streamed in this version.</p><div class="dpad"><button class="needs-device" data-key="up" aria-label="Up">↑</button><button class="needs-device" data-key="left" aria-label="Left">←</button><button class="needs-device" data-key="ok" aria-label="OK">OK</button><button class="needs-device" data-key="right" aria-label="Right">→</button><button class="needs-device" data-key="down" aria-label="Down">↓</button></div><button class="button button-outline needs-device" data-key="back">← Back</button><div id="control-result" role="status"></div></div><div class="tips-card"><div class="tips-icon">✳</div><h3>Device details.</h3><p>Use diagnostics to read power and SD-card status from the firmware.</p><button class="button button-dark needs-device" id="diagnostics">Run diagnostics →</button><pre id="diagnostics-result" class="device-info" hidden></pre></div></div>
+          <div class="form-card launch-panel"><div class="step-number">QUICK LAUNCH</div><h2>Open a device app<span class="orange">.</span></h2><p>Close any running application on the Flipper first. Available names depend on your firmware.</p><div class="launch-buttons"><button class="button button-outline needs-device" data-launch="Sub-GHz">Sub-GHz</button><button class="button button-outline needs-device" data-launch="NFC">NFC</button><button class="button button-outline needs-device" data-launch="125 kHz RFID">RFID</button><button class="button button-outline needs-device" data-launch="Infrared">Infrared</button><button class="button button-outline needs-device" data-launch="GPIO">GPIO</button><button class="button button-outline needs-device" data-launch="Bad KB">Bad KB</button><button class="button button-outline needs-device" data-launch="Archive">Archive</button></div><div id="launch-result" role="status"></div></div>
+        </section>
+
+        <section class="page" id="signals" hidden>
+          <div class="sub-intro"><div class="eyebrow"><span class="spark">✳</span> SUB-GHZ SIGNAL LAB</div><h1>Capture with <em>care.</em></h1><p>Record a short raw OOK signal from your own equipment to the Flipper's SD card.</p></div>
+          <div class="notice"><strong>Experimental, not a universal remote.</strong> Set the correct frequency first. This records raw OOK at a fixed 270 kHz bandwidth; it cannot detect the frequency, determine whether a signal is useful, or safely clone rolling codes. Replaying a rolling code can desynchronize a remote. You must separately confirm transmission and obey local radio rules.</div>
+          <div class="install-layout signal-layout"><div class="form-card"><div class="step-number">01 / RECORD &amp; SAVE</div><h2>Make a capture<span class="orange">.</span></h2><form id="capture-form"><label for="signal-name">Capture name</label><input id="signal-name" required pattern="[A-Za-z0-9][A-Za-z0-9_-]{0,60}" placeholder="my_remote"><label for="frequency">Frequency (Hz)</label><input id="frequency" type="number" required min="299999755" max="928000000"><label for="seconds">Capture duration (seconds)</label><input id="seconds" type="number" required min="1" max="10"><button class="button button-dark needs-device" type="submit">Capture and save →</button><div id="capture-result" role="status" aria-live="polite"></div></form></div><div class="form-card"><div class="step-number">02 / SAVED CAPTURES</div><h2>On your Flipper<span class="orange">.</span></h2><p>Transmit only devices you own or are authorized to test.</p><button class="button button-outline needs-device" id="refresh-signals">Refresh captures ↻</button><div id="signal-list" class="signal-list"><p>Connect and refresh to see saved captures.</p></div></div></div>
+        </section>
+
+        <section class="page" id="settings" hidden>
+          <div class="sub-intro"><div class="eyebrow"><span class="spark">✳</span> MAKE YOURSELF AT HOME</div><h1>Your <em>settings.</em></h1><p>Preferences are saved locally in this app or browser.</p></div>
+          <div class="install-layout"><div class="form-card"><div class="step-number">PREFERENCES</div><h2>Set things your way<span class="orange">.</span></h2><form id="settings-form"><label for="theme">Appearance</label><select id="theme"><option value="light">Light</option><option value="dark">Dark</option></select><label for="default-frequency">Default capture frequency (Hz)</label><input id="default-frequency" type="number" required min="299999755" max="928000000"><label for="default-seconds">Default capture duration (1–10 seconds)</label><input id="default-seconds" type="number" required min="1" max="10"><button class="button button-dark" type="submit">Save settings →</button><div id="settings-result" role="status"></div></form></div><div class="tips-card"><div class="tips-icon">✳</div><h3>Local by design.</h3><p>Settings stay on this computer. The catalog is only fetched when you choose to load it; no device details are sent to GitHub.</p></div></div>
+        </section>
+
+        <section class="page" id="learn" hidden>
+          <div class="sub-intro"><div class="eyebrow"><span class="spark">✳</span> KNOW BEFORE YOU GO</div><h1>A little field <em>guide.</em></h1><p>Good experiments start with good information.</p></div>
+          <div class="guide-grid">
+            <article class="guide-card"><div class="card-icon peach">↗</div><h3>Flipper documentation</h3><p>Get familiar with your device, its apps, and supported capabilities.</p><a href="https://docs.flipper.net/zero" target="_blank" rel="noopener noreferrer">READ THE DOCS →</a></article>
+            <article class="guide-card"><div class="card-icon lavender">↗</div><h3>Momentum firmware</h3><p>Find firmware-specific setup, releases, and compatibility information.</p><a href="https://momentum-fw.dev/wiki/Installation/" target="_blank" rel="noopener noreferrer">VISIT MOMENTUM →</a></article>
+            <article class="guide-card"><div class="card-icon mint">↗</div><h3>App catalog source</h3><p>Inspect community app manifests and follow links to their source code.</p><a href="https://github.com/flipperdevices/flipper-application-catalog" target="_blank" rel="noopener noreferrer">VIEW THE CATALOG →</a></article>
+          </div>
+          <div class="notice"><strong>Research responsibly.</strong> Only test hardware and systems you own or are authorized to use. Rolling-code remotes may not work with simple recording and replay; attempts can desynchronize a remote. The experimental signal lab is limited to raw OOK capture.</div>
+        </section>
+        <footer><span>FLIPPER STUDIO <span class="orange">✳</span> BUILT FOR TINKERING</span><span>YOUR DEVICE / YOUR SPACE &nbsp; · &nbsp; EXPERIMENT RESPONSIBLY</span></footer>
+      </div>
+    </main>
+  </div>
+  <dialog id="studio-install-dialog" aria-labelledby="studio-install-title" aria-describedby="studio-compatibility">
+    <div class="dialog-content">
+      <div class="eyebrow"><span class="spark">✳</span> YOUR FLIPPER IS CONNECTED</div>
+      <h2 id="studio-install-title">Install Flipper Studio?</h2>
+      <p>Put the Flipper Studio launcher on your device under <strong>Apps → Tools</strong>. It opens your existing device apps; it does not replace them.</p>
+      <div class="install-warning" id="studio-compatibility"></div>
+      <p>The bundled app was built for Momentum dev (API 87.1). A microSD card is required. Existing files are not overwritten.</p>
+      <progress id="studio-progress" max="1" value="0" hidden></progress>
+      <div id="studio-install-result" role="status" aria-live="polite"></div>
+      <div class="dialog-actions">
+        <button class="button button-dark" id="studio-install-button">Install on Flipper →</button>
+        <button class="button button-outline" id="studio-choose-file">Choose a compatible FAP</button>
+        <button class="button button-plain" id="studio-install-close">Not now</button>
+      </div>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
